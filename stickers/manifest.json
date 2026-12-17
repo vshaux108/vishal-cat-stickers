@@ -1,0 +1,65 @@
+{
+  "base_url": "https://raw.githubusercontent.com/vshaux108/vishal-cat-stickers/main/stickers/",
+  "packs": [
+    {
+      "id": "vishalcatpack",
+      "name": "Vishal Cat Stickers",
+      "stickers": [
+        {
+          "file": "01-kahna-kya-chahte-ho.webp",
+          "emoji": "🤔"
+        },
+        {
+          "file": "02-ho-gaya-kaam.webp",
+          "emoji": "👍"
+        },
+        {
+          "file": "03-hansi-aa-gayi.webp",
+          "emoji": "😂"
+        },
+        {
+          "file": "04-are-waah.webp",
+          "emoji": "😮"
+        },
+        {
+          "file": "05-thak-gaya-yaar.webp",
+          "emoji": "😴"
+        },
+        {
+          "file": "06-bilkul-nahi.webp",
+          "emoji": "🙅"
+        }
+      ]
+    },
+    {
+      "id": "vishalcatpack2",
+      "name": "Vishal Cat Stickers 2",
+      "stickers": [
+        {
+          "file": "01-bahut-badhiya.webp",
+          "emoji": "👏"
+        },
+        {
+          "file": "02-mujhe-nahi-pata.webp",
+          "emoji": "🤷"
+        },
+        {
+          "file": "03-chalo-chalte-hain.webp",
+          "emoji": "🚶"
+        },
+        {
+          "file": "04-khana-kha-liya.webp",
+          "emoji": "🍽️"
+        },
+        {
+          "file": "05-phone-karo.webp",
+          "emoji": "📞"
+        },
+        {
+          "file": "06-shubh-ratri.webp",
+          "emoji": "🌙"
+        }
+      ]
+    }
+  ]
+}
