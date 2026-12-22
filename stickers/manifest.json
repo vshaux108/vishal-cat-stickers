@@ -106,6 +106,60 @@
         {
           "file": "18-pakka-na.webp",
           "emoji": "🤨"
+        },
+        {
+          "file": "19-kya-chal-raha-hai.webp",
+          "emoji": "🧐"
+        },
+        {
+          "file": "20-sab-moh-maya-hai.webp",
+          "emoji": "🧘"
+        },
+        {
+          "file": "21-bhai-maan-gaye.webp",
+          "emoji": "🫡"
+        },
+        {
+          "file": "22-jhoot-mat-bol.webp",
+          "emoji": "🫵"
+        },
+        {
+          "file": "23-chal-bhaag.webp",
+          "emoji": "💨"
+        },
+        {
+          "file": "24-mera-kya.webp",
+          "emoji": "🥲"
+        }
+      ]
+    },
+    {
+      "id": "dogeshbhaipack",
+      "name": "Dogesh Bhai Stickers",
+      "stickers": [
+        {
+          "file": "01-dogesh-bhai-bolte.webp",
+          "emoji": "😎"
+        },
+        {
+          "file": "02-kya-scene-hai.webp",
+          "emoji": "🤔"
+        },
+        {
+          "file": "03-scene-set-hai.webp",
+          "emoji": "👌"
+        },
+        {
+          "file": "04-aaj-meri-taraf-se.webp",
+          "emoji": "🎉"
+        },
+        {
+          "file": "05-nahi-ho-payega.webp",
+          "emoji": "😩"
+        },
+        {
+          "file": "06-swaad-aa-gaya.webp",
+          "emoji": "😋"
         }
       ]
     }
