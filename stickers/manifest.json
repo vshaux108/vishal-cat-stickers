@@ -359,6 +359,20 @@
           "emoji": "👉"
         }
       ]
+    },
+    {
+      "id": "bhaiyyajipack",
+      "name": "Bhaiyya Ji Stickers",
+      "stickers": [
+        {
+          "file": "01-burbak.webp",
+          "emoji": "🤦"
+        },
+        {
+          "file": "02-are-o-babua.webp",
+          "emoji": "😉"
+        }
+      ]
     }
   ]
 }
