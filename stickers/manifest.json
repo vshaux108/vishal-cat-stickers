@@ -305,6 +305,60 @@
           "emoji": "👑"
         }
       ]
+    },
+    {
+      "id": "desi3dfunnypack",
+      "name": "Desi 3D Funny Stickers",
+      "stickers": [
+        {
+          "file": "01-bhai-kya-kar-raha-hai.webp",
+          "emoji": "🤦"
+        },
+        {
+          "file": "02-ek-number-bhai.webp",
+          "emoji": "👌"
+        },
+        {
+          "file": "03-jalwa-hai-hamara.webp",
+          "emoji": "😎"
+        },
+        {
+          "file": "04-ye-badiya-tha-guru.webp",
+          "emoji": "😂"
+        },
+        {
+          "file": "05-paisa-hi-paisa-hoga.webp",
+          "emoji": "🤑"
+        },
+        {
+          "file": "06-system-hang-ho-gaya.webp",
+          "emoji": "🤯"
+        },
+        {
+          "file": "07-bada-aaya.webp",
+          "emoji": "🤨"
+        },
+        {
+          "file": "08-abhi-nahi-bhai.webp",
+          "emoji": "✋"
+        },
+        {
+          "file": "09-farak-nahi-padta.webp",
+          "emoji": "🙄"
+        },
+        {
+          "file": "10-tension-mat-le-bhai.webp",
+          "emoji": "🤝"
+        },
+        {
+          "file": "11-mood-off-hai.webp",
+          "emoji": "😔"
+        },
+        {
+          "file": "12-chalo-niklo.webp",
+          "emoji": "👉"
+        }
+      ]
     }
   ]
 }
