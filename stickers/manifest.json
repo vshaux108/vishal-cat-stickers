@@ -409,6 +409,112 @@
           "emoji": "🥺"
         }
       ]
+    },
+    {
+      "id": "bhaiyyajianimated",
+      "name": "Bhaiyya Ji Animated",
+      "animated": true,
+      "stickers": [
+        {
+          "file": "01-burbak.webp",
+          "emoji": "🤦"
+        },
+        {
+          "file": "02-are-o-babua.webp",
+          "emoji": "😉"
+        },
+        {
+          "file": "03-kya-bhokaal-ba.webp",
+          "emoji": "😎"
+        },
+        {
+          "file": "04-jab-dekho-bakaiti.webp",
+          "emoji": "😩"
+        },
+        {
+          "file": "05-ram-ram.webp",
+          "emoji": "🙏"
+        },
+        {
+          "file": "06-bhag-iha-se.webp",
+          "emoji": "✋"
+        },
+        {
+          "file": "07-kaisan-ba.webp",
+          "emoji": "🤗"
+        },
+        {
+          "file": "08-ghonchu.webp",
+          "emoji": "🤪"
+        },
+        {
+          "file": "09-ka-chal-rahal-ba.webp",
+          "emoji": "🤔"
+        },
+        {
+          "file": "10-pagla-gaye-ho-ka.webp",
+          "emoji": "🤨"
+        },
+        {
+          "file": "11-hamake-maf-kara.webp",
+          "emoji": "🥺"
+        }
+      ]
+    },
+    {
+      "id": "desi3danimated",
+      "name": "Desi 3D Animated",
+      "animated": true,
+      "stickers": [
+        {
+          "file": "01-bhai-kya-kar-raha-hai.webp",
+          "emoji": "🤦"
+        },
+        {
+          "file": "02-ek-number-bhai.webp",
+          "emoji": "👌"
+        },
+        {
+          "file": "03-jalwa-hai-hamara.webp",
+          "emoji": "😎"
+        },
+        {
+          "file": "04-ye-badiya-tha-guru.webp",
+          "emoji": "😂"
+        },
+        {
+          "file": "05-paisa-hi-paisa-hoga.webp",
+          "emoji": "🤑"
+        },
+        {
+          "file": "06-system-hang-ho-gaya.webp",
+          "emoji": "🤯"
+        },
+        {
+          "file": "07-bada-aaya.webp",
+          "emoji": "🤨"
+        },
+        {
+          "file": "08-abhi-nahi-bhai.webp",
+          "emoji": "✋"
+        },
+        {
+          "file": "09-farak-nahi-padta.webp",
+          "emoji": "🙄"
+        },
+        {
+          "file": "10-tension-mat-le-bhai.webp",
+          "emoji": "🤝"
+        },
+        {
+          "file": "11-mood-off-hai.webp",
+          "emoji": "😔"
+        },
+        {
+          "file": "12-chalo-niklo.webp",
+          "emoji": "👉"
+        }
+      ]
     }
   ]
 }
